@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.0.10
+# IronMON Analyzer — V1.1.1
 
 **Un compagnon gratuit pour vos runs IronMON, développé par Neromancia.**
 
@@ -12,9 +12,9 @@ Suivez votre Pokémon, comparez vos attaques, explorez les cartes et gardez une 
 
 **[Site officiel et téléchargement](https://ironmonanalyzer.com/) · [Guide d’installation](https://ironmonanalyzer.com/guide.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
-## Version 1.0.10 — disponible
+## Version 1.1.1 — disponible
 
-La 1.0.10 améliore la recherche des attaques en français et en anglais, ajoute les confirmations centrales de reset et de pivot, et harmonise l’interface. L’assistance et le tutoriel sont actualisés pour les trackers Nintendo DS/GBA, les langues, les patches et les changements de jeu. Les IV des pivots précoces sur Platine se précisent jusqu’au niveau 10 ; les pivots tardifs conservent leur première mesure réelle, notamment au niveau 11 sur Noir 2 / Blanc 2 et au niveau 23 sur Platine. Aucun patch de ROM ni tracker personnel modifié n’est installé par cette mise à jour.
+La 1.1.1 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions par nom, BST ou taux et rend le conseiller d’attaques plus clair. Les titres, icônes et cadres sont harmonisés. Les dernières corrections de cartes de Platine et Blanc 2 sont incluses ; vos propres corrections gardent la priorité. Les runs, Tier Lists, Monaris et réglages OBS sont conservés. Aucun patch de ROM ni changement de tracker n’est installé.
 
 **[Télécharger la version actuelle](https://ironmonanalyzer.com/) · [Toutes les notes de version](https://ironmonanalyzer.com/release-notes.html)**
 
@@ -30,11 +30,11 @@ La 1.0.10 améliore la recherche des attaques en français et en anglais, ajoute
 
 ### Pokédex — une run en cours
 
-![Pokédex avec Nostenfer suivi en direct](images/interface.png)
+![Pokédex : IV et Pokémon suivi en direct](images/interface.png)
 
 ### Attaques — comparer avant de choisir
 
-![Simulateur et conseiller d’attaques avec Nostenfer](images/attaques.png)
+![Simulateur et conseiller d’attaques](images/attaques.png)
 
 ### Tier List — votre classement personnel
 
@@ -42,7 +42,7 @@ La 1.0.10 améliore la recherche des attaques en français et en anglais, ajoute
 
 ## Jeux et installation
 
-La version publique 1.0.10 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
+La version publique 1.1.1 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
 
 Les jeux Nintendo DS utilisent le NDS IronMON Tracker. Rouge Feu et Émeraude utilisent le tracker GBA de Besteon avec l’extension Analyzer. La langue et les patches du jeu doivent être compatibles avec le tracker choisi ; consultez le guide.
 

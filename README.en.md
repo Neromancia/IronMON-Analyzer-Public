@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.0.10
+# IronMON Analyzer — V1.1.1
 
 **A free companion for your IronMON runs, developed by Neromancia.**
 
@@ -12,9 +12,9 @@ Track your Pokémon, compare movesets, explore maps and keep a record of your ad
 
 **[Official website and download](https://ironmonanalyzer.com/index.en.html) · [Installation guide](https://ironmonanalyzer.com/guide.en.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
-## Version 1.0.10 — available
+## Version 1.1.1 — available
 
-Version 1.0.10 improves French and English move search, adds central reset and pivot confirmations, and refreshes the interface. Assistance and the tutorial now cover Nintendo DS/GBA trackers, languages, patches and switching games. Early Platinum IV references advance to level 10; later pivots retain their first real measurement, including level-11 Black 2 / White 2 pivots and level-23 Platinum pivots. This update does not install ROM patches or personal tracker modifications.
+Version 1.1.1 refines the Pokédex with a compact IV column, adds evolution sorting by name, BST or rate, and makes move advice clearer. Headings, icons and frames are more consistent. The latest Platinum and White 2 map corrections are included; personal edits take priority. Runs, Tier Lists, Monaris and OBS settings are preserved. No ROM patch or tracker modification is installed.
 
 **[Download the current version](https://ironmonanalyzer.com/index.en.html) · [Full release notes](https://ironmonanalyzer.com/release-notes.en.html)**
 
@@ -42,7 +42,7 @@ Version 1.0.10 improves French and English move search, adds central reset and p
 
 ## Games and installation
 
-Public version 1.0.10 supports **Pokémon HeartGold / SoulSilver, Platinum, Black / White, Black 2 / White 2, FireRed and Emerald**.
+Public version 1.1.1 supports **Pokémon HeartGold / SoulSilver, Platinum, Black / White, Black 2 / White 2, FireRed and Emerald**.
 
 Nintendo DS games use the NDS IronMON Tracker. FireRed and Emerald use Besteon’s GBA tracker with the Analyzer extension. Your game language and patches must be compatible with the tracker you choose; see the guide.
 

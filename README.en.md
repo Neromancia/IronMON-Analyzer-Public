@@ -10,7 +10,7 @@
 
 Track your Pokémon, compare movesets, explore maps and keep a record of your adventures in a Windows application that runs on your PC.
 
-**[Official website and download](https://ironmonanalyzer.com/index.en.html) · [Installation guide](https://ironmonanalyzer.com/guide.en.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
+**[Official website and download](https://ironmonanalyzer.com/index.en.html) · [Game & tracker setup (French)](https://ironmonanalyzer.com/installation-jeux.html) · [Using Analyzer](https://ironmonanalyzer.com/guide.en.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
 ## Version 1.1.1 — available
 

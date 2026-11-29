@@ -10,7 +10,7 @@
 
 Suivez votre Pokémon, comparez vos attaques, explorez les cartes et gardez une trace de vos aventures dans une application Windows qui fonctionne sur votre PC.
 
-**[Site officiel et téléchargement](https://ironmonanalyzer.com/) · [Guide d’installation](https://ironmonanalyzer.com/guide.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
+**[Site officiel et téléchargement](https://ironmonanalyzer.com/) · [Installer son jeu et son tracker](https://ironmonanalyzer.com/installation-jeux.html) · [Utiliser Analyzer](https://ironmonanalyzer.com/guide.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
 ## Version 1.1.1 — disponible
 
@@ -48,7 +48,7 @@ Les jeux Nintendo DS utilisent le NDS IronMON Tracker. Rouge Feu et Émeraude ut
 
 Elle s’utilise sur **Windows 64 bits**, avec BizHawk et le tracker compatible configurés selon le guide. L’installateur d’Analyzer ne demande pas d’installer Python, Git ou Codex. Aucun jeu ni ROM n’est fourni. Il n’existe pas de version mobile ou tablette.
 
-1. Préparez l’émulateur, le jeu et le tracker en suivant le [guide](https://ironmonanalyzer.com/guide.html).
+1. Préparez l’émulateur, le jeu et le tracker en suivant le [tutoriel de votre jeu](https://ironmonanalyzer.com/installation-jeux.html).
 2. Téléchargez et installez Analyzer depuis le [site officiel](https://ironmonanalyzer.com/).
 3. Connectez le tracker dans l’application et lancez votre run.
 

@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.1.1
+# IronMON Analyzer — V1.1.2
 
 **Un compagnon gratuit pour vos runs IronMON, développé par Neromancia.**
 
@@ -12,9 +12,9 @@ Suivez votre Pokémon, comparez vos attaques, explorez les cartes et gardez une 
 
 **[Site officiel et téléchargement](https://ironmonanalyzer.com/) · [Installer son jeu et son tracker](https://ironmonanalyzer.com/installation-jeux.html) · [Utiliser Analyzer](https://ironmonanalyzer.com/guide.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
-## Version 1.1.1 — disponible
+## Version 1.1.2 — disponible
 
-La 1.1.1 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions par nom, BST ou taux et rend le conseiller d’attaques plus clair. Les titres, icônes et cadres sont harmonisés. Les dernières corrections de cartes de Platine et Blanc 2 sont incluses ; vos propres corrections gardent la priorité. Les runs, Tier Lists, Monaris et réglages OBS sont conservés. Aucun patch de ROM ni changement de tracker n’est installé.
+La 1.1.2 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions par nom, BST ou taux et rend le conseiller d’attaques plus clair. Les titres, icônes et cadres sont harmonisés. Les dernières corrections de cartes de Platine et Blanc 2 sont incluses ; vos propres corrections gardent la priorité. Les runs, Tier Lists, Monaris et réglages OBS sont conservés. Aucun patch de ROM ni changement de tracker n’est installé.
 
 **[Télécharger la version actuelle](https://ironmonanalyzer.com/) · [Toutes les notes de version](https://ironmonanalyzer.com/release-notes.html)**
 
@@ -40,9 +40,15 @@ La 1.1.1 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions 
 
 ![Tier List personnelle de Noir 2 / Blanc 2 avec le Pokémon de la run](images/tier-list.png)
 
+## Nouveau dans la 1.1.2
+
+- **Hall of Fame communautaire** : partage volontaire, classements par jeu et fiches détaillées avec PP, puissance, précision, stats et IV disponibles.
+- **Panthéon des victoires** : retrouvez les victoires partagées sur le [site](https://ironmonanalyzer.com/victoires.html). Les anciennes victoires et demandes de badge passent par une vérification vidéo du créateur.
+- **Cartes et tutoriels** : corrections de Platine et Noir 2 du 6 décembre, catégories des attaques harmonisées et guides d’installation renforcés.
+
 ## Jeux et installation
 
-La version publique 1.1.1 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
+La version publique 1.1.2 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
 
 Les jeux Nintendo DS utilisent le NDS IronMON Tracker. Rouge Feu et Émeraude utilisent le tracker GBA de Besteon avec l’extension Analyzer. La langue et les patches du jeu doivent être compatibles avec le tracker choisi ; consultez le guide.
 
@@ -57,6 +63,8 @@ Elle s’utilise sur **Windows 64 bits**, avec BizHawk et le tracker compatible 
 Les runs, le Hall of Fame et la collection Monaris sont conservés dans le profil local. L’application propose une sauvegarde de ces données. Les corrections personnelles des cartes sont enregistrées dans le navigateur utilisé et sont distinctes de cette sauvegarde de profil.
 
 Le site compte les départs de téléchargement de façon agrégée ; ce nombre ne correspond pas au nombre d’utilisateurs ou d’installations terminées. Consultez les [crédits et la confidentialité](https://ironmonanalyzer.com/credits-confidentialite.html) pour les détails.
+
+Le partage communautaire est volontaire : après confirmation, le pseudo et la fiche choisie deviennent publics. L’e-mail de vérification reste privé ; les sauvegardes, fichiers de jeu et notes personnelles ne sont pas publiés.
 
 ## Une aide pour décider
 

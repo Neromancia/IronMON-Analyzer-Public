@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.1.1
+# IronMON Analyzer — V1.1.2
 
 **A free companion for your IronMON runs, developed by Neromancia.**
 
@@ -12,9 +12,9 @@ Track your Pokémon, compare movesets, explore maps and keep a record of your ad
 
 **[Official website and download](https://ironmonanalyzer.com/index.en.html) · [Game & tracker setup (French)](https://ironmonanalyzer.com/installation-jeux.html) · [Using Analyzer](https://ironmonanalyzer.com/guide.en.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
-## Version 1.1.1 — available
+## Version 1.1.2 — available
 
-Version 1.1.1 refines the Pokédex with a compact IV column, adds evolution sorting by name, BST or rate, and makes move advice clearer. Headings, icons and frames are more consistent. The latest Platinum and White 2 map corrections are included; personal edits take priority. Runs, Tier Lists, Monaris and OBS settings are preserved. No ROM patch or tracker modification is installed.
+Version 1.1.2 refines the Pokédex with a compact IV column, adds evolution sorting by name, BST or rate, and makes move advice clearer. Headings, icons and frames are more consistent. The latest Platinum and White 2 map corrections are included; personal edits take priority. Runs, Tier Lists, Monaris and OBS settings are preserved. No ROM patch or tracker modification is installed.
 
 **[Download the current version](https://ironmonanalyzer.com/index.en.html) · [Full release notes](https://ironmonanalyzer.com/release-notes.en.html)**
 
@@ -40,9 +40,15 @@ Version 1.1.1 refines the Pokédex with a compact IV column, adds evolution sort
 
 ![Personal Black 2 / White 2 Tier List with the current Pokémon, shown in French](images/tier-list.png)
 
+## New in 1.1.2
+
+- **Community Hall of Fame**: voluntary sharing, rankings by game and detailed cards with PP, power, accuracy, stats and available IV estimates.
+- **Victory Pantheon**: browse shared victories on the [website](https://ironmonanalyzer.com/victoires.html?lang=en). Past victories and Verified badge requests are reviewed by the creator using the video.
+- **Maps and tutorials**: December 6 Platinum and Black 2 corrections, consistent move category icons and improved installation guides.
+
 ## Games and installation
 
-Public version 1.1.1 supports **Pokémon HeartGold / SoulSilver, Platinum, Black / White, Black 2 / White 2, FireRed and Emerald**.
+Public version 1.1.2 supports **Pokémon HeartGold / SoulSilver, Platinum, Black / White, Black 2 / White 2, FireRed and Emerald**.
 
 Nintendo DS games use the NDS IronMON Tracker. FireRed and Emerald use Besteon’s GBA tracker with the Analyzer extension. Your game language and patches must be compatible with the tracker you choose; see the guide.
 
@@ -57,6 +63,8 @@ It runs on **64-bit Windows**, with BizHawk and a compatible tracker configured 
 Runs, Hall of Fame entries and your Monaris collection are stored in your local profile. The application includes a backup option for this data. Personal map corrections are saved in the browser you use and are separate from the profile backup.
 
 The website counts download starts in aggregate; this number does not represent unique users or completed installations. See the [credits and privacy notice](https://ironmonanalyzer.com/credits-confidentialite.en.html) for details.
+
+Community sharing is optional: after confirmation, your nickname and selected card become public. The review email stays private; saves, game files and personal notes are not published.
 
 ## Help with decisions
 

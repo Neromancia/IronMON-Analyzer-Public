@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.1.2
+# IronMON Analyzer — V1.1.3
 
 **Un compagnon gratuit pour vos runs IronMON, développé par Neromancia.**
 
@@ -40,6 +40,12 @@ La 1.1.2 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions 
 
 ![Tier List personnelle de Noir 2 / Blanc 2 avec le Pokémon de la run](images/tier-list.png)
 
+## Correctif 1.1.3
+
+- Partage des défaites, resets, abandons et runs terminées : aucun champ vidéo ou e-mail. Pour une victoire Analyzer, ces champs apparaissent uniquement si le badge Vérifiée est demandé.
+- Formulaire de partage : cases à cocher séparées, textes sans chevauchement et confirmation toujours accessible.
+- Classement général : l’ouverture de Progression sélectionne automatiquement le tri Progression et toutes les tentatives du jeu choisi. Les données, cartes et partages existants sont conservés.
+
 ## Nouveau dans la 1.1.2
 
 - **Hall of Fame communautaire** : partage volontaire, classements par jeu et fiches détaillées avec PP, puissance, précision, stats et IV disponibles.
@@ -48,7 +54,7 @@ La 1.1.2 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions 
 
 ## Jeux et installation
 
-La version publique 1.1.2 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
+La version publique 1.1.3 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
 
 Les jeux Nintendo DS utilisent le NDS IronMON Tracker. Rouge Feu et Émeraude utilisent le tracker GBA de Besteon avec l’extension Analyzer. La langue et les patches du jeu doivent être compatibles avec le tracker choisi ; consultez le guide.
 

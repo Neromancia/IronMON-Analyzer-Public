@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.1.2
+# IronMON Analyzer — V1.1.3
 
 **A free companion for your IronMON runs, developed by Neromancia.**
 
@@ -39,6 +39,12 @@ Version 1.1.2 refines the Pokédex with a compact IV column, adds evolution sort
 ### Tier List — your personal rankings
 
 ![Personal Black 2 / White 2 Tier List with the current Pokémon, shown in French](images/tier-list.png)
+
+## 1.1.3 fixes
+
+- Sharing defeats, resets, abandoned and finished runs: no video or email fields. For an Analyzer victory, these fields appear only when requesting the Verified badge.
+- Sharing form: separate checkbox rows, no overlapping text and an accessible confirmation button.
+- Community leaderboard: opening Progress automatically selects the Progress sort and all attempts for the selected game. Existing data, maps and shared entries are preserved.
 
 ## New in 1.1.2
 

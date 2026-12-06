@@ -1,3 +1,11 @@
+# IronMON Analyzer 1.1.3
+
+06/12/2026
+
+- Partage des défaites, resets, abandons et runs terminées : aucun champ vidéo ou e-mail. Pour une victoire Analyzer, ces champs apparaissent uniquement si le badge Vérifiée est demandé.
+- Formulaire de partage : cases à cocher séparées, textes sans chevauchement et confirmation toujours accessible.
+- Classement général : l’ouverture de Progression sélectionne automatiquement le tri Progression et toutes les tentatives du jeu choisi. Les données, cartes et partages existants sont conservés.
+
 # IronMON Analyzer 1.1.2
 
 06/12/2026

@@ -1,3 +1,11 @@
+# IronMON Analyzer 1.1.3
+
+06/12/2026
+
+- Sharing defeats, resets, abandoned and finished runs: no video or email fields. For an Analyzer victory, these fields appear only when requesting the Verified badge.
+- Sharing form: separate checkbox rows, no overlapping text and an accessible confirmation button.
+- Community leaderboard: opening Progress automatically selects the Progress sort and all attempts for the selected game. Existing data, maps and shared entries are preserved.
+
 # IronMON Analyzer 1.1.2
 
 06/12/2026

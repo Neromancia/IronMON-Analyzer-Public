@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.1.3
+# IronMON Analyzer — V1.1.4
 
 **Un compagnon gratuit pour vos runs IronMON, développé par Neromancia.**
 
@@ -12,9 +12,9 @@ Suivez votre Pokémon, comparez vos attaques, explorez les cartes et gardez une 
 
 **[Site officiel et téléchargement](https://ironmonanalyzer.com/) · [Installer son jeu et son tracker](https://ironmonanalyzer.com/installation-jeux.html) · [Utiliser Analyzer](https://ironmonanalyzer.com/guide.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
-## Version 1.1.2 — disponible
+## Version 1.1.4 — disponible
 
-La 1.1.2 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions par nom, BST ou taux et rend le conseiller d’attaques plus clair. Les titres, icônes et cadres sont harmonisés. Les dernières corrections de cartes de Platine et Blanc 2 sont incluses ; vos propres corrections gardent la priorité. Les runs, Tier Lists, Monaris et réglages OBS sont conservés. Aucun patch de ROM ni changement de tracker n’est installé.
+La 1.1.4 affine l’analyse et les verdicts, corrige les formes alternatives DS et les sprites OBS, conserve votre ordre de Tier List et ajoute la carte détachable avec épinglage et aide WebView2. Les CT d’arènes des six jeux et les dernières corrections de Noir 2 sont incluses. Le comptage d’utilisation reste facultatif et désactivé par défaut. Vos runs, cartes personnelles, Monaris et réglages sont conservés.
 
 **[Télécharger la version actuelle](https://ironmonanalyzer.com/) · [Toutes les notes de version](https://ironmonanalyzer.com/release-notes.html)**
 
@@ -54,7 +54,7 @@ La 1.1.2 affine le Pokédex et ses IV en colonne, ajoute le tri des évolutions 
 
 ## Jeux et installation
 
-La version publique 1.1.3 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
+La version publique 1.1.4 accompagne **Pokémon HeartGold / SoulSilver, Platine, Noir / Blanc, Noir 2 / Blanc 2, Rouge Feu et Émeraude**.
 
 Les jeux Nintendo DS utilisent le NDS IronMON Tracker. Rouge Feu et Émeraude utilisent le tracker GBA de Besteon avec l’extension Analyzer. La langue et les patches du jeu doivent être compatibles avec le tracker choisi ; consultez le guide.
 

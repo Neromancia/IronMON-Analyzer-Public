@@ -1,3 +1,14 @@
+# IronMON Analyzer 1.1.4
+
+12/12/2026
+
+- Refined analysis: whole-profile verdicts, short caveats and a Good run grade. Better handling of abilities, setup, variable-power moves and tactical roles, without stacking the same penalties.
+- DS alternate forms: recognition, pivots, sprites and OBS fixes, including Darmanitan and Rotom.
+- Tier List: custom ordering survives moves and reopening the application.
+- Detachable native map window, pinnable above the game, with annotations and bilingual WebView2 help.
+- Gym reward TMs for all six games. Black 2 map updated with December 12 corrections; personal map edits retain priority.
+- Optional usage counting, OFF by default, and balanced settings. More reliable local HTTP rejection responses and verified profile preservation.
+
 # IronMON Analyzer 1.1.3
 
 06/12/2026

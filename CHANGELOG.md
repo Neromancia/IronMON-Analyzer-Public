@@ -1,3 +1,14 @@
+# IronMON Analyzer 1.1.4
+
+12/12/2026
+
+- Analyse affinée : verdict fondé sur l’ensemble du Pokémon, réserves courtes et niveau « Bonne run ». Talents, placements, attaques variables et rôles tactiques mieux pris en compte, sans cumuler les mêmes malus.
+- Formes alternatives DS : reconnaissance, pivots, sprites et affichage OBS corrigés, notamment Darumacho et Motisma.
+- Tier List : ordre personnalisé conservé lors des déplacements et après réouverture.
+- Carte détachable dans une fenêtre native, épinglable au-dessus du jeu, avec annotations et aide WebView2 en français et anglais.
+- CT offertes par les champions d’arène pour les six jeux. Carte Noir 2 mise à jour avec les corrections du 12 décembre ; priorité conservée pour vos corrections personnelles.
+- Comptage d’utilisation facultatif, désactivé par défaut, et réglages harmonisés. Réponses HTTP locales stabilisées et conservation des profils vérifiée.
+
 # IronMON Analyzer 1.1.3
 
 06/12/2026

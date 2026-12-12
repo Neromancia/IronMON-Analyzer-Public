@@ -4,7 +4,7 @@
   <img src="images/ironmon-analyzer.png" width="300" alt="IronMON Analyzer">
 </p>
 
-# IronMON Analyzer — V1.1.3
+# IronMON Analyzer — V1.1.4
 
 **A free companion for your IronMON runs, developed by Neromancia.**
 
@@ -12,9 +12,9 @@ Track your Pokémon, compare movesets, explore maps and keep a record of your ad
 
 **[Official website and download](https://ironmonanalyzer.com/index.en.html) · [Game & tracker setup (French)](https://ironmonanalyzer.com/installation-jeux.html) · [Using Analyzer](https://ironmonanalyzer.com/guide.en.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
-## Version 1.1.2 — available
+## Version 1.1.4 — available
 
-Version 1.1.2 refines the Pokédex with a compact IV column, adds evolution sorting by name, BST or rate, and makes move advice clearer. Headings, icons and frames are more consistent. The latest Platinum and White 2 map corrections are included; personal edits take priority. Runs, Tier Lists, Monaris and OBS settings are preserved. No ROM patch or tracker modification is installed.
+Version 1.1.4 refines analysis and verdicts, fixes DS alternate forms and OBS sprites, preserves custom Tier List order and adds a pinnable native map window with WebView2 help. Gym TMs for six games and the latest Black 2 map corrections are included. Usage counting remains optional and OFF by default. Runs, personal map edits, Monaris and settings are preserved.
 
 **[Download the current version](https://ironmonanalyzer.com/index.en.html) · [Full release notes](https://ironmonanalyzer.com/release-notes.en.html)**
 

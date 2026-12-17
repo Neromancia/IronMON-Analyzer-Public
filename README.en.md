@@ -12,6 +12,8 @@ Track your Pokémon, compare movesets, explore maps and keep a record of your ad
 
 **[Official website and download](https://ironmonanalyzer.com/index.en.html) · [Game & tracker setup (French)](https://ironmonanalyzer.com/installation-jeux.html) · [Using Analyzer](https://ironmonanalyzer.com/guide.en.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
+**Website — December 17, 2026:** stable trailer layout, responsive images and clearer search metadata. The visual design and navigation remain unchanged.
+
 ## Version 1.1.4 — available
 
 Version 1.1.4 refines analysis and verdicts, fixes DS alternate forms and OBS sprites, preserves custom Tier List order and adds a pinnable native map window with WebView2 help. Gym TMs for six games and the latest Black 2 map corrections are included. Usage counting remains optional and OFF by default. Runs, personal map edits, Monaris and settings are preserved.

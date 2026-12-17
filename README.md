@@ -12,6 +12,8 @@ Suivez votre Pokémon, comparez vos attaques, explorez les cartes et gardez une 
 
 **[Site officiel et téléchargement](https://ironmonanalyzer.com/) · [Installer son jeu et son tracker](https://ironmonanalyzer.com/installation-jeux.html) · [Utiliser Analyzer](https://ironmonanalyzer.com/guide.html) · [Contact](mailto:contact.ironmonanalyzer@gmail.com)**
 
+**Site — 17 décembre 2026 :** cadre vidéo stabilisé, images adaptées aux écrans et textes de référencement précisés. Le style et le parcours restent identiques.
+
 ## Version 1.1.4 — disponible
 
 La 1.1.4 affine l’analyse et les verdicts, corrige les formes alternatives DS et les sprites OBS, conserve votre ordre de Tier List et ajoute la carte détachable avec épinglage et aide WebView2. Les CT d’arènes des six jeux et les dernières corrections de Noir 2 sont incluses. Le comptage d’utilisation reste facultatif et désactivé par défaut. Vos runs, cartes personnelles, Monaris et réglages sont conservés.
